@@ -1,0 +1,14 @@
+1. **What is JSX, and why is it used?**  
+ans: JSX stands for JavaScript XML and is a syntax extension for JavaScript that allows developers to write HTML-like markup directly inside JavaScript files when building React applications. JSX makes the UI code easier to understand and visually aligns with HTML, while also letting developers embed JavaScript expressions for dynamic content. Under the hood, JSX is transpiled into JavaScript function calls (like React.createElement), enabling the browser to render the correct DOM structure.
+
+2. **What is the difference between State and Props?**  
+ans: Props are values passed from a parent component to a child and enable external configuration of components; they are immutable from the child’s perspective. State, on the other hand, is data that a component maintains locally and can update internally, typically in response to user actions or events. Changes to either props or state cause components to re-render, but props manage communication between components, while state manages the internal logic and dynamic behavior of individual components.
+
+3. **What is the useState hook, and how does it work?**  
+ans: The useState hook is a React function used in functional components to introduce state variables. By calling const [state, setState] = useState(initialState), developers create a piece of state and a function to update it. When the updater function (e.g., setState) is called, React re-renders the component to reflect the new state value. The state persists across re-renders and is unique to each component instance.
+
+4. **How can you share state between components in React?**  
+ans: To share state between components, the most common technique is "lifting state up". This involves moving the shared state to their nearest common parent and passing it down to child components via props, ensuring both components access and modify the same state. For complex scenarios, the React Context API allows you to provide and consume shared state globally across your component tree without manual prop-drilling.
+
+5. **How is event handling done in React?**  
+ans: Event handling in React is achieved through JSX attributes using the camelCase naming convention, such as onClick, onChange, or onSubmit. To handle events, you define a function and assign it to the relevant JSX element as an attribute—for example, Click Me. React event handlers receive a synthetic event object, ensuring consistent behavior across browsers and providing access to useful properties and methods, like event.preventDefault() for preventing default actions.
